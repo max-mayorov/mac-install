@@ -1,0 +1,76 @@
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
+# Official command-line client for Aiven
+brew "aiven-client"
+# Improved shell history for zsh, bash, fish and nushell
+brew "atuin"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Dependency manager for Cocoa projects
+brew "cocoapods"
+# Container runtimes on MacOS (and Linux) with minimal setup
+brew "colima"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Isolated development environments using Docker
+brew "docker-compose"
+# Modern, maintained replacement for ls
+brew "eza"
+# Fast and simple Node.js version manager
+brew "fnm"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Kubernetes package manager
+brew "helm"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# CLI for managing Apache Kafka
+brew "kafkactl"
+# Apache Kafka C/C++ library
+brew "librdkafka"
+# Generic command-line non-JVM Apache Kafka producer and consumer
+brew "kcat"
+# Tool that can switch between kubectl contexts easily and create aliases
+brew "kubectx"
+# Drop-in replacement for Terraform. Infrastructure as Code Tool
+brew "opentofu"
+# Audio codec
+brew "opus"
+# API for decoding and seeking in .opus files
+brew "opusfile"
+# Execute binaries from Python packages in isolated environments
+brew "pipx"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
+# Framework for managing multi-language pre-commit hooks
+brew "pre-commit"
+# Easily download, build, install, upgrade, and uninstall Python packages
+brew "python-setuptools"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.13"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Tool to build, change, and version infrastructure
+brew "terraform"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# GPU-accelerated terminal emulator
+cask "alacritty"
+# Screenshot software with built-in annotation tools
+cask "flameshot"
+# Kubernetes IDE
+cask "freelens"
+# Set of tools to manage resources and applications hosted on Google Cloud
+cask "gcloud-cli"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Graphically shows disk usage within a file system
+cask "grandperspective"
+# Reverse proxy, secure introspectable tunnels to localhost
+cask "ngrok"
+# Finds large, unwanted files and deletes them
+cask "omnidisksweeper"
+# Command-line shell and scripting language
+cask "powershell"
